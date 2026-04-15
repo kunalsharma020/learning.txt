@@ -1,0 +1,159 @@
+# 🔥 Two Pointer Pattern (DSA Notes)
+
+## 📌 What is Two Pointer?
+
+Two Pointer is a technique where we use **two indices (pointers)** to traverse data (mostly arrays/strings) efficiently instead of using nested loops.
+
+👉 Reduces time complexity from **O(n²) → O(n)**
+
+---
+
+## 🎯 When to Use?
+
+Use Two Pointer when:
+
+* Array/String is **sorted** (most common)
+* Need to find:
+
+  * Pair / triplet
+  * Subarray / substring
+* Working with:
+
+  * Palindrome
+  * Opposite ends processing
+  * Sliding window variation
+
+---
+
+## ⚡ Types of Two Pointer Patterns
+
+### 1. Opposite Direction (Left ↔ Right)
+
+```cpp
+int l = 0, r = n - 1;
+while (l < r) {
+    if (condition) l++;
+    else r--;
+}
+```
+
+📌 Use cases:
+
+* Two Sum (sorted)
+* Container With Most Water
+* Palindrome check
+
+---
+
+### 2. Same Direction (Slow & Fast)
+
+```cpp
+int slow = 0;
+for (int fast = 0; fast < n; fast++) {
+    if (condition) {
+        swap(arr[slow], arr[fast]);
+        slow++;
+    }
+}
+```
+
+📌 Use cases:
+
+* Remove duplicates
+* Move zeroes
+* Partition array
+
+---
+
+### 3. Sliding Window (Dynamic Two Pointer)
+
+```cpp
+int l = 0;
+for (int r = 0; r < n; r++) {
+    // expand window
+
+    while (window invalid) {
+        l++; // shrink window
+    }
+}
+```
+
+📌 Use cases:
+
+* Longest substring without repeating
+* Subarray sum problems
+* Max/min window problems
+
+---
+
+## 🧠 Key Intuition
+
+* Avoid brute force (nested loops)
+* Use pointers to **reuse previous computation**
+* Move pointers based on **condition**
+
+---
+
+## 🔥 Important Problems
+
+### Easy
+
+* Two Sum (sorted)
+* Valid Palindrome
+* Move Zeroes
+
+### Medium
+
+* Container With Most Water
+* 3Sum
+* Remove Duplicates from Sorted Array
+
+### Sliding Window
+
+* Longest Substring Without Repeating Characters
+* Minimum Window Substring
+* Max Sum Subarray of Size K
+
+---
+
+## ⚠️ Common Mistakes
+
+❌ Using two pointers on unsorted array (without logic)
+❌ Not handling duplicates
+❌ Infinite loop (wrong pointer movement)
+❌ Confusing sliding window with fixed window
+
+---
+
+## 💡 Pro Tips
+
+* Sorted array → Think Two Pointer first
+* Subarray/substring → Think Sliding Window
+* Always check:
+
+  * Can I reduce nested loop?
+  * Can I move pointers smartly?
+
+---
+
+## 🚀 Time Complexity
+
+* Usually: **O(n)**
+* Space: **O(1)**
+
+---
+
+## 📝 Quick Pattern Recognition
+
+| Problem Type       | Pattern           |
+| ------------------ | ----------------- |
+| Sorted pair sum    | Opposite pointers |
+| Remove duplicates  | Slow-fast         |
+| Subarray/substring | Sliding window    |
+
+---
+
+
+---
+
+
